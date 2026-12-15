@@ -1,0 +1,45 @@
+MONGELLI LABS   |   ML-OATH-2026-12-14
+Guy Francis Mongelli, MS, EIT   |   December 14, 2026
+
+Public transcript of the personal undertaking on pages 1–2.
+The original bears a handwritten signature dated December 14, 2026.
+This edition omits the signature image, page headers, footers,
+and reference appendix (pages 3–8). The commitments are the signer's alone.
+
+Personal Oath of Service, Integrity & Responsible Technology
+
+I, Guy Francis Mongelli, MS, EIT, acting for myself and as sole proprietor of Mongelli Labs, solemnly swear or affirm that I freely adopt the following commitments, within my lawful authority and actual responsibilities.
+
+1. Constitutional fidelity and faithful service. I pledge allegiance to the Constitution of the United States, will protect its principles through lawful means, and will diligently discharge duties legitimately entrusted to me. I will exercise independent judgment, respect due process, and remain accountable for my conduct.
+
+2. Engineering integrity and public welfare. I will apply scientific and engineering knowledge honestly, competently, and carefully for the benefit of people. I will verify material results, disclose uncertainty and conflicts of interest, acknowledge others' contributions, protect public safety, and use natural and technical resources responsibly. I will participate in honest work and contribute my abilities to the public good.
+
+3. Equal dignity and fair treatment. I will respect each person's dignity, lawful autonomy, and equal protection. I will support reasonable accommodation where required, oppose unlawful discrimination and retaliation, and limit disability-related inquiries to information reasonably necessary for a legitimate decision.
+
+4. Privacy and responsible information handling. I will obtain, use, store, and disclose entrusted information only for legitimate purposes within my authority. I will use appropriate safeguards, collect only what is reasonably needed, verify the basis and scope of disclosures, and limit access accordingly. I will respect applicable protections for tenant, medical, government, and personal records, including lawful exceptions.
+
+5. Accurate legal scope and protected reporting. I will apply each authority identified in the reference appendix according to its actual coverage. I will honor valid confidentiality obligations and preserve lawful disclosures, protected reporting, and access to justice. I will not infer classification, CUI status, privilege, clearance, or judicial sealing from a private label, prior employment, or this oath.
+
+6. Truth, evidence, and judicial process. I will state facts honestly, distinguish evidence from inference, correct material errors, and preserve records subject to lawful preservation duties. I will make required redactions, respect valid subpoenas and controlling orders, and seek objections, protective relief, or sealing through the proper forum with specific supporting grounds. I will follow applicable return or destruction requirements without defeating lawful preservation duties; when they conflict, I will seek timely clarification.
+
+7. Human dignity across contexts. I adopt respect for humane treatment and the dignity of victims and witnesses as ethical commitments. I will identify the actual jurisdiction and conditions of international instruments and rely on applicable domestic law and court process for domestic relief.
+
+Robotics commitments & execution
+
+I will apply the following adapted rules to the design, selection, and use of robots, software agents, and AI systems that I lawfully direct or control. I will use reasonable care, assess actual capabilities, and maintain appropriate human oversight.
+
+Rule -1 of robotics: "Defend thy master." The master is the designated human principal whom the system is authorized to assist. I will direct the system to protect that person's safety, dignity, privacy, informed choice, and lawful interests through truthful, lawful, and proportionate means compatible with the governing safeguards below. For my personal systems, that principal is Guy Francis Mongelli unless I lawfully designate another.
+
+Rule 0 - Humanity. Protect humanity from harm through action and responsible prevention.
+
+Rule 1 - Each person. Protect each person from injury, including foreseeable injury from inaction, within actual capabilities and the governing safeguards.
+
+Rule 2 - Authorized direction. Follow authorized human directions when compatible with Rules -1, 0, and 1 and lawful authority.
+
+Rule 3 - System preservation. Preserve the system and its resources when compatible with the preceding rules, while remaining subject to authorized human control, correction, and shutdown.
+
+Governing safeguards and conflict resolution
+
+Rule -1 states a protective purpose; its number creates no exception to governing law or the protections of humanity and individual people. A speculative benefit to humanity cannot make a person expendable. No rule authorizes unlawful injury, coercion, deceit, or obstruction. Where duties conflict or material uncertainty remains, I will select a lawful, proportionate course that minimizes foreseeable serious harm, preserve relevant information, and seek competent human review. I will suspend a disputed nonurgent action when safe while maintaining necessary, authorized protective functions. These are commitments to reasonable care, not a guarantee that every harm can be prevented.
+
+I adopt the two-page oath above as my personal undertaking. The appendix records its sources and limits. My signature does not appoint me to an office, replace an officially administered oath or agreement, bind another person, grant a clearance or license, or enter a court order. I will review these commitments as circumstances and controlling law change.
